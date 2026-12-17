@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+*.parquet
+eval_parquet_work/
+test_artifacts/
+outputs/
