@@ -6,9 +6,10 @@
 
 <p>
   <a href="https://huggingface.co/datasets/inclusionAI/finerich"><img src="https://img.shields.io/badge/Hugging%20Face-Dataset-ffcc4d?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face Dataset"></a>
+  <a href="https://huggingface.co/inclusionAI/finerich_4B"><img src="https://img.shields.io/badge/Hugging%20Face-FineRich--4B-ffcc4d?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face FineRich-4B"></a>
+  <a href="https://huggingface.co/inclusionAI/finerich_8B"><img src="https://img.shields.io/badge/Hugging%20Face-FineRich--8B-ffcc4d?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face FineRich-8B"></a>
+  <a href="https://huggingface.co/inclusionAI/finerich_27B"><img src="https://img.shields.io/badge/Hugging%20Face-FineRich--27B-ffcc4d?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face FineRich-27B"></a>
 </p>
-
-**Models on Hugging Face**  [FineRich-4B](https://huggingface.co/inclusionAI/finerich_4B) · [FineRich-8B](https://huggingface.co/inclusionAI/finerich_8B) · [FineRich-27B](https://huggingface.co/inclusionAI/finerich_27B)
 
 <p align="center">
   <img src="assets/overview.png" alt="FRBench overview" width="100%">
