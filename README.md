@@ -5,6 +5,7 @@
 \*Corresponding authors.
 
 <p>
+  <a href="https://arxiv.org/html/2612.11339v1"><img src="https://img.shields.io/badge/arXiv-2612.11339-b31b1b?style=flat-square&logo=arxiv&logoColor=white" alt="FineRich paper on arXiv"></a>
   <a href="https://huggingface.co/datasets/inclusionAI/finerich"><img src="https://img.shields.io/badge/Hugging%20Face-Dataset-ffcc4d?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face Dataset"></a>
   <a href="https://huggingface.co/inclusionAI/finerich_4B"><img src="https://img.shields.io/badge/Hugging%20Face-FineRich--4B-ffcc4d?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face FineRich-4B"></a>
   <a href="https://huggingface.co/inclusionAI/finerich_8B"><img src="https://img.shields.io/badge/Hugging%20Face-FineRich--8B-ffcc4d?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face FineRich-8B"></a>
@@ -21,6 +22,7 @@ We also propose FineRich, a novel model for fine-grained TIU trained via prefix-
 Experiments show that FineRich achieves leading performance on FRBench while improving performance on other fine-grained TIU and general OCR benchmarks.
 
 ## 📢 News
+- The [FineRich paper](https://arxiv.org/html/2612.11339v1) is available on arXiv.
 - Evaluation benchmark and code: [FRBench](https://huggingface.co/datasets/inclusionAI/finerich) · [Evaluation Code](https://github.com/inclusionAI/FineRich)
 
 
@@ -75,6 +77,9 @@ If you use FRBench, please cite:
 @misc{zhang2026finerich,
   title={FineRich: Towards Holistic Fine-grained Text-rich Image Understanding via Versatile HTML-based Synthesis},
   author={Beibei Zhang and Zongyi Li and Jun Lan and Zhiheng Li and Huijia Zhu and Weiqiang Wang},
-  year={2026}
+  year={2026},
+  eprint={2612.11339},
+  archivePrefix={arXiv},
+  url={https://arxiv.org/html/2612.11339v1}
 }
 ```
