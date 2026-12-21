@@ -1,0 +1,22 @@
+README.md
+  s_6b1663fd609f09::t_8f6b7138338802 8,25,80-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "c20a98eaf75f520ff5c5d041c913730eafcd65d2",
+  "prompts": {},
+  "sessions": {
+    "s_6b1663fd609f09": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bd1-3248-77e0-8c78-01a8046a73b6",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zongyi <zongyi@MacBook-Pro.local>"
+    }
+  },
+  "trace_turns": {
+    "t_8f6b7138338802": 110
+  }
+}
